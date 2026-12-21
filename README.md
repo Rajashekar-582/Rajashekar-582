@@ -1,18 +1,18 @@
 # Rajashekar Nerella
 
-**Data Engineer** at Quadrant Technologies, Hyderabad — building data platforms on Microsoft Fabric and Databricks, and shipping products end to end.
+**Data Engineer** based in Hyderabad — building data platforms on Microsoft Fabric and Databricks, and shipping products end to end.
 
 ## About
 
-- Data Engineer since June 2024, working on Microsoft Fusion financial-services data projects
+- Data Engineer since June 2024, building enterprise data platforms
 - Core stack: Microsoft Fabric, Azure Databricks, PySpark, SQL, Python, Delta Lake
 - B.Tech, Computer Science & Engineering (2019–2023)
 
 ## Certifications
 
 - Databricks Certified Data Engineer Professional (May 2026)
-- Microsoft Certified: Fabric Data Engineer Associate (DP-600)
-- Microsoft Certified: Azure Databricks / Data Engineering (DP-700)
+- Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)
+- Microsoft Certified: Fabric Data Engineer Associate (DP-700)
 - Microsoft Certified: Azure Data Fundamentals (DP-900)
 
 ## Live products
